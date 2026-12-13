@@ -137,6 +137,11 @@ export const translations: Record<string, Translation> = {
     },
     unit: {
       gram: 'г',
+      pieces: 'шт.',
+      kcal: 'ккал',
+      protein: 'Б',
+      fat: 'Ж',
+      carbs: 'У',
     },
     footer: {
       copy: '© 2026 NAMI · Inspired by Batumi',
@@ -279,6 +284,11 @@ export const translations: Record<string, Translation> = {
     },
     unit: {
       gram: 'g',
+      pieces: 'pcs',
+      kcal: 'kcal',
+      protein: 'P',
+      fat: 'F',
+      carbs: 'C',
     },
     footer: {
       copy: '© 2026 NAMI · Inspired by Batumi',
@@ -421,6 +431,11 @@ export const translations: Record<string, Translation> = {
     },
     unit: {
       gram: 'გ',
+      pieces: 'ცალი',
+      kcal: 'კკალ',
+      protein: 'ცილ',
+      fat: 'ცხ',
+      carbs: 'ნახშ',
     },
     footer: {
       copy: '© 2026 NAMI · Inspired by Batumi',

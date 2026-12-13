@@ -196,3 +196,77 @@
   .wave-draw { stroke-dashoffset: 0; }
   .editorial-cell img { transition: none; }
 }
+
+/* ─── KBZhU bar (menu cards + product modal) ───────────────── */
+/* Wrapper is a size container so the bar adapts to the CARD width,
+   not the viewport: narrow cards get two rows, wide cards one row. */
+.nutrition-wrap {
+  container-type: inline-size;
+  margin: 0 0 14px;
+}
+.nutrition-bar {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  background: #8DBDD5;
+  color: var(--dark);
+  border-radius: 10px;
+  padding: 6px 4px;
+  font-family: var(--font-manrope), sans-serif;
+  line-height: 1.2;
+}
+.nutrition-kcal {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding: 0 4px 5px;
+  font-size: 12px;
+  white-space: nowrap;
+}
+.nutrition-kcal strong { font-weight: 700; }
+.nutrition-flame { width: 14px; height: 14px; flex-shrink: 0; }
+.nutrition-macro {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1px;
+  min-width: 0;
+  padding: 0 2px;
+  white-space: nowrap;
+}
+.nutrition-macro + .nutrition-macro { border-left: 1px solid rgba(42, 38, 36, 0.28); }
+.nutrition-label { font-size: 9px; opacity: 0.7; }
+.nutrition-value { font-size: 11px; font-weight: 500; font-variant-numeric: tabular-nums; }
+
+@container (min-width: 330px) {
+  .nutrition-bar {
+    grid-template-columns: auto repeat(3, minmax(0, 1fr));
+    align-items: center;
+    padding: 7px 10px;
+  }
+  .nutrition-kcal {
+    grid-column: auto;
+    padding: 0 12px 0 2px;
+    font-size: 13px;
+  }
+  .nutrition-macro {
+    flex-direction: row;
+    justify-content: center;
+    gap: 5px;
+    padding: 0 6px;
+    border-left: 1px solid rgba(42, 38, 36, 0.28);
+  }
+  .nutrition-label { font-size: 12px; opacity: 1; }
+  .nutrition-value { font-size: 12px; font-weight: 400; }
+}
+
+.menu-card-pieces,
+.product-modal-pieces {
+  font-family: var(--font-manrope), sans-serif;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  color: var(--brown);
+  opacity: 0.6;
+  margin: -2px 0 12px;
+}

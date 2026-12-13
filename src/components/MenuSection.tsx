@@ -6,6 +6,7 @@ import { useLocale } from '@/lib/locale-context'
 import { useCart } from '@/lib/cart-context'
 import { supabase } from '@/lib/supabase'
 import { ProductModal } from './ProductModal'
+import { NutritionBar, getPieces } from './NutritionBar'
 import { isNewItem } from '@/lib/new-badge'
 import type { MenuItem } from '@/types'
 
@@ -56,7 +57,7 @@ export function MenuSection() {
         .from('menu_items')
         // Only the columns actually rendered by the menu card / modal —
         // smaller payload than select('*')
-        .select('id, name_ru, name_en, name_ka, description_ru, description_en, description_ka, price, image_url, sort_order, new_until')
+        .select('id, name_ru, name_en, name_ka, description_ru, description_en, description_ka, price, image_url, sort_order, new_until, calories, protein, fat, carbs, pieces_count')
         .eq('category', activeCategory)
         .eq('is_available', true)
         .order('sort_order', { ascending: true })
@@ -320,6 +321,14 @@ export function MenuSection() {
                   {getName(item)}
                 </h3>
 
+                {getPieces(item) !== null && (
+                  <p className="menu-card-pieces">
+                    {getPieces(item)} {t.unit.pieces}
+                  </p>
+                )}
+
+                <NutritionBar item={item} />
+
                 <p
                   className="menu-card-desc font-light mb-5"
                   style={{
@@ -455,6 +464,13 @@ export function MenuSection() {
             -webkit-box-orient: vertical !important;
             overflow: hidden !important;
             line-height: 1.15 !important;
+          }
+          #menu .menu-card-pieces {
+            font-size: 10px !important;
+            margin: -1px 0 6px !important;
+          }
+          #menu .menu-card .nutrition-wrap {
+            margin-bottom: 8px !important;
           }
           #menu .menu-card-desc {
             font-size: 10px !important;

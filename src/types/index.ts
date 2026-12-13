@@ -11,6 +11,13 @@ export interface MenuItem {
   description_ka: string
   price: number
   weight_g?: number
+  // Nutrition per whole roll (not per 100 g). All NULL/absent => no KBZhU bar.
+  calories?: number | null
+  protein?: number | null
+  fat?: number | null
+  carbs?: number | null
+  // Pieces per roll. NULL/absent (sets, shawarma rolls) => nothing shown.
+  pieces_count?: number | null
   image_url: string | null
   is_available: boolean
   is_featured: boolean
@@ -153,6 +160,11 @@ export interface Translation {
   }
   unit: {
     gram: string
+    pieces: string
+    kcal: string
+    protein: string
+    fat: string
+    carbs: string
   }
   footer: {
     copy: string

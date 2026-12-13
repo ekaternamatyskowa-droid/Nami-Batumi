@@ -18,6 +18,11 @@ export type Database = {
           sort_order: number
           created_at: string
           new_until: string | null
+          calories: number | null
+          protein: number | null
+          fat: number | null
+          carbs: number | null
+          pieces_count: number | null
         }
         Insert: Omit<Database['public']['Tables']['menu_items']['Row'], 'id' | 'created_at'>
         Update: Partial<Database['public']['Tables']['menu_items']['Insert']>

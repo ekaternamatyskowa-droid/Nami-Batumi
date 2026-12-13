@@ -5,6 +5,7 @@ import { useLocale } from '@/lib/locale-context'
 import { useCart } from '@/lib/cart-context'
 import { trackViewContent } from '@/lib/pixel'
 import { isNewItem } from '@/lib/new-badge'
+import { NutritionBar, getPieces } from './NutritionBar'
 import type { MenuItem } from '@/types'
 
 interface ProductModalProps {
@@ -181,6 +182,14 @@ export function ProductModal({ item, onClose }: ProductModalProps) {
           >
             {name}
           </h2>
+
+          {getPieces(item) !== null && (
+            <p className="product-modal-pieces">
+              {getPieces(item)} {t.unit.pieces}
+            </p>
+          )}
+
+          <NutritionBar item={item} />
 
           <p
             style={{
