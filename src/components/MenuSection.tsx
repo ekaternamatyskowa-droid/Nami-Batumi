@@ -21,6 +21,7 @@ const FALLBACK_SIGNATURE: MenuItem[] = [
 
 const CATEGORIES = [
   'cold_rolls',
+  'healthy_rolls',
   'tempura',
   'baked_rolls',
   'sets',

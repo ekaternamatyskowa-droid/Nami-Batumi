@@ -55,6 +55,7 @@ export const translations: Record<string, Translation> = {
       title: 'Выберите своё',
       categories: {
         cold_rolls: 'Холодные роллы',
+healthy_rolls: 'ПП роллы',
         baked_rolls: 'Запечённые роллы',
         sauces: 'Соусы',
         signature: 'Signature',
@@ -202,6 +203,7 @@ export const translations: Record<string, Translation> = {
       title: 'Choose yours',
       categories: {
         cold_rolls: 'Cold rolls',
+healthy_rolls: 'Healthy Rolls',
         baked_rolls: 'Baked rolls',
         sauces: 'Sauces',
         signature: 'Signature',
@@ -349,6 +351,7 @@ export const translations: Record<string, Translation> = {
       title: 'აირჩიეთ',
       categories: {
         cold_rolls: 'ცივი როლები',
+healthy_rolls: 'ჯანსაღი რულები',
         baked_rolls: 'გამომცხვარი როლები',
         sauces: 'სოუსები',
         signature: 'Signature',
