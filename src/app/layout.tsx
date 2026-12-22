@@ -20,10 +20,10 @@ const manrope = Manrope({
 })
 
 export const metadata: Metadata = {
-  title: 'SEALINE',
+  title: 'SEA LINE',
   description: 'Доставка суши в Батуми.',
   openGraph: {
-    title: 'SEALINE',
+    title: 'SEA LINE',
     description: 'Доставка суши в Батуми.',
     images: ['/photos/batumi-sunset-beach.png'],
   },
