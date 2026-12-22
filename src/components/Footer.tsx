@@ -27,7 +27,7 @@ export function Footer() {
           letterSpacing: '0.12em',
         }}
       >
-        NAMI
+        SEA LINE
       </span>
 
       {/* Decorative wave */}

@@ -283,7 +283,7 @@ export function OrderForm({ isOpen, onClose, onSuccess }: OrderFormProps) {
               <br />
               В ближайшее время с вами свяжется оператор для подтверждения.
               <br /><br />
-              <span style={{ color: 'rgba(243,232,218,0.85)' }}>Спасибо, что выбрали NAMI ❤️</span>
+              <span style={{ color: 'rgba(243,232,218,0.85)' }}>Спасибо, что выбрали SEA LINE ❤️</span>
             </p>
 
             <button

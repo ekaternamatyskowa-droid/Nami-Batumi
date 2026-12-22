@@ -62,7 +62,7 @@ export function Nav() {
             transition: 'color 0.4s',
           }}
         >
-          NAMI
+          SEA LINE
         </a>
 
         {/* Desktop links */}
@@ -287,7 +287,7 @@ export function Nav() {
         >
           {/* Instagram */}
           <a
-            href="https://instagram.com/nami.batumi"
+            href="https://instagram.com/sealine.batumi"
             target="_blank"
             rel="noopener noreferrer"
             style={{

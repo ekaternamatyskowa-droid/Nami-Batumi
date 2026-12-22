@@ -24,13 +24,13 @@ export const translations: Record<string, Translation> = {
       eyebrow: 'Наша история',
       heading: 'Вдохновлённые\nБатуми',
       text1:
-        'NAMI — это больше, чем доставка суши. Мы вдохновлены атмосферой Батуми: шумом волн, тёплыми закатами и моментами, которые хочется разделить с близкими.',
+        'SEA LINE — это больше, чем доставка суши. Мы вдохновлены атмосферой Батуми: шумом волн, тёплыми закатами и моментами, которые хочется разделить с близкими.',
       text2:
         'Мы готовим роллы из качественных ингредиентов и уделяем внимание каждой детали, чтобы каждый заказ превращал обычный вечер в маленькое событие.',
     },
     moments: {
       eyebrow: 'Атмосфера',
-      title: 'NAMI\nMoments',
+      title: 'SEA LINE\nMoments',
       tagline: 'Каждый вечер у моря — особенный',
       labels: [
         'Закат на двоих',
@@ -145,7 +145,7 @@ healthy_rolls: 'ПП роллы',
       carbs: 'У',
     },
     footer: {
-      copy: '© 2026 NAMI · Inspired by Batumi',
+      copy: '© 2026 SEA LINE · Inspired by Batumi',
     },
   },
 
@@ -172,13 +172,13 @@ healthy_rolls: 'ПП роллы',
       eyebrow: 'Our story',
       heading: 'Sea.\nEvening.\nRoll.',
       text1:
-        'NAMI is more than sushi delivery. It is the mood of a Batumi sunset — when the air smells of the sea and the evening holds a quiet promise.',
+        'SEA LINE is more than sushi delivery. It is the mood of a Batumi sunset — when the air smells of the sea and the evening holds a quiet promise.',
       text2:
         'Every roll is crafted so you can feel that moment, even when you are home.',
     },
     moments: {
       eyebrow: 'Atmosphere',
-      title: 'NAMI\nMoments',
+      title: 'SEA LINE\nMoments',
       tagline: 'Every seaside evening is unique',
       labels: [
         'Sunset over the Black Sea',
@@ -293,7 +293,7 @@ healthy_rolls: 'Healthy Rolls',
       carbs: 'C',
     },
     footer: {
-      copy: '© 2026 NAMI · Inspired by Batumi',
+      copy: '© 2026 SEA LINE · Inspired by Batumi',
     },
   },
 
@@ -320,13 +320,13 @@ healthy_rolls: 'Healthy Rolls',
       eyebrow: 'ჩვენი ისტორია',
       heading: 'ზღვა.\nსაღამო.\nროლი.',
       text1:
-        'NAMI სუშის მიწოდებაზე მეტია. ეს ბათუმის მზის ჩასვლის განწყობაა — როდესაც ჰაერი ზღვის სუნს ასხივებს.',
+        'SEA LINE სუშის მიწოდებაზე მეტია. ეს ბათუმის მზის ჩასვლის განწყობაა — როდესაც ჰაერი ზღვის სუნს ასხივებს.',
       text2:
         'თითოეული როლი შექმნილია ისე, რომ ეს მომენტი სახლშიც იგრძნოთ.',
     },
     moments: {
       eyebrow: 'ატმოსფერო',
-      title: 'NAMI\nMoments',
+      title: 'SEA LINE\nMoments',
       tagline: 'ყოველი საღამო ზღვის პირას განსაკუთრებულია',
       labels: [
         'მზის ჩასვლა შავ ზღვაზე',
@@ -441,7 +441,7 @@ healthy_rolls: 'ჯანსაღი რულები',
       carbs: 'ნახშ',
     },
     footer: {
-      copy: '© 2026 NAMI · Inspired by Batumi',
+      copy: '© 2026 SEA LINE · Inspired by Batumi',
     },
   },
 }

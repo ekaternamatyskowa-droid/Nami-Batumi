@@ -123,7 +123,7 @@ export function WorkingHoursModal() {
             marginBottom: '16px',
           }}
         >
-          NAMI · Batumi
+          SEA LINE · Batumi
         </p>
 
         <h3

@@ -25,7 +25,7 @@ export async function sendOrderToTelegram(order: {
     .join('\n')
 
   const message = [
-    `🍱 Новый заказ NAMI #${order.id.slice(-6).toUpperCase()}`,
+    `🍱 Новый заказ SEA LINE #${order.id.slice(-6).toUpperCase()}`,
     '',
     itemsText,
     '',

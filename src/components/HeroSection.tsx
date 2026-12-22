@@ -72,7 +72,7 @@ export function HeroSection() {
             animation: 'fadeUp 1.4s 0.5s both',
           }}
         >
-          NAMI
+          SEA LINE
         </h1>
 
         {/* Animated wave */}

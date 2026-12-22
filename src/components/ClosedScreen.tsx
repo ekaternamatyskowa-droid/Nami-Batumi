@@ -30,10 +30,10 @@ export function ClosedScreen() {
         textAlign: 'center',
       }}
     >
-      {/* NAMI logo */}
+      {/* SEA LINE logo */}
       <img
         src="/images/logo-main.png"
-        alt="NAMI — Inspired by Batumi"
+        alt="SEA LINE — Inspired by Batumi"
         style={{
           width: '100%',
           maxWidth: '280px',

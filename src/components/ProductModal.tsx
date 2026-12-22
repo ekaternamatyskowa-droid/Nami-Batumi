@@ -163,7 +163,7 @@ export function ProductModal({ item, onClose }: ProductModalProps) {
                 letterSpacing: '0.1em',
               }}
             >
-              NAMI
+              SEA LINE
             </div>
           )}
         </div>

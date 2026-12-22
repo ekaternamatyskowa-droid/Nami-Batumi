@@ -117,7 +117,7 @@ export function ContactSection() {
           >
             {/* Instagram */}
             <a
-              href="https://instagram.com/nami_batumi"
+              href="https://instagram.com/sealine.batumi"
               target="_blank"
               rel="noopener noreferrer"
               className="contact-card"
