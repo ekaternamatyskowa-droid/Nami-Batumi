@@ -20,11 +20,11 @@ const manrope = Manrope({
 })
 
 export const metadata: Metadata = {
-  title: 'NAMI — Inspired by Batumi',
-  description: 'Доставка суши в Батуми. Вкус моментов у моря.',
+  title: 'SEALINE',
+  description: 'Доставка суши в Батуми.',
   openGraph: {
-    title: 'NAMI — Inspired by Batumi',
-    description: 'Премиальная доставка суши в Батуми.',
+    title: 'SEALINE',
+    description: 'Доставка суши в Батуми.',
     images: ['/photos/batumi-sunset-beach.png'],
   },
 }
