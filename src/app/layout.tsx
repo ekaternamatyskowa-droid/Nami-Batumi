@@ -20,7 +20,8 @@ const manrope = Manrope({
 })
 
 export const metadata: Metadata = {
-  title: 'SEA LINE',
+  metadataBase: new URL('https://www.sealine.ge'),
+title: 'SEA LINE',
   description: 'Доставка суши в Батуми.',
   openGraph: {
     title: 'SEA LINE',
