@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import Script from 'next/script'
 import { Cormorant_Garamond, Manrope } from 'next/font/google'
 import './globals.css'
 import { LocaleProvider } from '@/lib/locale-context'
@@ -21,7 +22,7 @@ const manrope = Manrope({
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://www.sealine.ge'),
-title: 'SEA LINE',
+  title: 'SEA LINE',
   description: 'Доставка суши в Батуми.',
   openGraph: {
     title: 'SEA LINE',
@@ -39,23 +40,34 @@ export default function RootLayout({
     <html lang="ru" className={`${cormorant.variable} ${manrope.variable}`}>
       <body className="bg-cream font-manrope text-dark antialiased overflow-x-hidden">
 
-       <!-- Meta Pixel Code -->
-<script>
-!function(f,b,e,v,n,t,s)
-{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window, document,'script',
-'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '1725121915796742');
-fbq('track', 'PageView');
-</script>
-<noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=1725121915796742&ev=PageView&noscript=1"
-/></noscript>
-<!-- End Meta Pixel Code -->
+        <Script
+          id="meta-pixel"
+          strategy="afterInteractive"
+          dangerouslySetInnerHTML={{
+            __html: `
+              !function(f,b,e,v,n,t,s)
+              {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+              n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+              if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+              n.queue=[];t=b.createElement(e);t.async=!0;
+              t.src=v;s=b.getElementsByTagName(e)[0];
+              s.parentNode.insertBefore(t,s)}(window, document,'script',
+              'https://connect.facebook.net/en_US/fbevents.js');
+              fbq('init', '1725121915796742');
+              fbq('track', 'PageView');
+            `,
+          }}
+        />
+
+        <noscript>
+          <img
+            height="1"
+            width="1"
+            style={{ display: 'none' }}
+            src="https://www.facebook.com/tr?id=1725121915796742&ev=PageView&noscript=1"
+            alt=""
+          />
+        </noscript>
 
         <LocaleProvider>
           <CartProvider>{children}</CartProvider>
